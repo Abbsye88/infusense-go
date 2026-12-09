@@ -1,0 +1,2 @@
+# Dev: proxy Vite meneruskan /api ke server Go. Produksi: Go (FRONTEND_DIR) atau Nginx yang melayani /api.
+API_PROXY_TARGET=http://127.0.0.1:8000
